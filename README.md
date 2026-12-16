@@ -1,2 +1,2 @@
 # weekwise
-let me track my week 
+hi everyone this is to let me track how i spend my time
